@@ -1,0 +1,220 @@
+
+:root {
+  --black:      #000000;  
+  --red:        #b00020;   
+  --gold:       #d4af37;   
+  --white:      #ffffff;   
+  --gold-light: #faf1cf;   
+  --cream:      #f8f5ec;   
+  --grey:       #333333;   
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;   
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--black);
+  background-color: var(--cream);              
+}
+
+h1 {
+  color: var(--gold);                          
+}
+
+h2 {
+  color: var(--red);                           
+}
+
+h3 {
+  color: var(--black);                         
+}
+
+a {
+  color: var(--red);
+}
+
+
+header {
+  background-color: var(--black);
+  padding: 1rem;
+}
+
+header h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.5rem;
+}
+
+nav ul {
+  display: flex;          
+  flex-wrap: wrap;        
+  gap: 0.25rem;
+  list-style: none;       
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  display: block;
+  padding: 0.5rem 1rem;
+  color: var(--white);
+  background-color: var(--red);
+  border-radius: 4px;
+  text-decoration: none;  
+}
+
+nav a:hover,
+nav a:focus {
+  background-color: var(--gold);   
+  color: var(--black);
+}
+
+nav a[aria-current="page"] {       
+  background-color: var(--gold);
+  color: var(--black);
+  font-weight: bold;
+}
+
+
+main {
+  max-width: 900px;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
+}
+
+section,
+article {
+  background-color: var(--white);
+  border-radius: 6px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.25rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border-top: 4px solid var(--gold);   
+}
+
+.square-list {
+  list-style-type: square;     
+  padding-left: 1.5rem;
+}
+
+.square-list li::marker {
+  color: var(--red);           
+}
+
+
+footer {
+  background-color: var(--black);
+  color: var(--white);
+  padding: 1rem;
+  font-size: 0.9rem;
+  text-align: center;
+  border-top: 4px solid var(--red);
+}
+
+footer a {
+  color: var(--gold);
+}
+
+
+.table-wrapper {
+  overflow-x: auto;            
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--white);
+}
+
+caption {
+  caption-side: top;
+  text-align: left;
+  font-weight: bold;
+  color: var(--black);
+  padding-bottom: 0.5rem;
+}
+
+th,
+td {
+  border: 1px solid var(--grey);   
+  padding: 0.6rem 0.75rem;         
+  text-align: left;
+  vertical-align: top;
+}
+
+thead th {
+  background-color: var(--red);    
+  color: var(--white);             
+  font-weight: bold;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: var(--white);
+}
+
+tbody tr:nth-child(even) {
+  background-color: var(--gold-light);
+}
+
+tfoot th,
+tfoot td {
+  background-color: var(--gold);
+  color: var(--black);
+  font-weight: bold;
+}
+
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  max-width: 420px;
+  padding: 0.5rem;
+  font: inherit;
+  border: 1px solid var(--grey);
+  border-radius: 4px;
+}
+
+fieldset {
+  border: 1px solid var(--gold);
+  border-radius: 6px;
+  margin: 0 0 1rem 0;
+  padding: 0.75rem 1rem;
+}
+
+fieldset label {
+  display: block;
+  margin: 0.25rem 0;
+}
+
+legend {
+  font-weight: bold;
+  color: var(--red);
+}
+
+.required {
+  color: var(--red);
+  font-weight: bold;
+}
+
+button {
+  background-color: var(--red);
+  color: var(--white);
+  border: none;
+  border-radius: 4px;
+  padding: 0.6rem 1.2rem;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--gold);
+  color: var(--black);
+}
